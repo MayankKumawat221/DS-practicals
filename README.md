@@ -1,1 +1,1 @@
-# DS-practicalsOriginal practicals by Jiya Vachhani and contributors. Further changes by Aryan.
+# DS-practicals by Aryan.
