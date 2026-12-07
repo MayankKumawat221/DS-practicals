@@ -1,1 +1,1 @@
-# DS-practicals by aryan
+# DS-practicals 
